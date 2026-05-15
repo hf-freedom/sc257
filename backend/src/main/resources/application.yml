@@ -1,0 +1,10 @@
+server:
+  port: 8002
+
+spring:
+  application:
+    name: anti-cheating-exam-system
+
+logging:
+  level:
+    com.exam: DEBUG
